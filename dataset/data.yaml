@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 4
+names: ['apple', 'banana', 'ginger', 'onion']
+
+roboflow:
+  workspace: tsailungs-workspace-ekywp
+  project: my-first-project-g0oif
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/tsailungs-workspace-ekywp/my-first-project-g0oif/dataset/2

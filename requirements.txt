@@ -1,0 +1,32 @@
+# AI-IoT Smart Inventory Management System — Python Dependencies
+# Python 3.10+ recommended
+#
+# PyTorch (GPU): install separately from https://pytorch.org/get-started/locally/
+#   e.g. pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+# All other packages below can be installed with: pip install -r requirements.txt
+
+# ── Core ML / Computer Vision ─────────────────────────────────────
+ultralytics>=8.0.0          # YOLOv8 framework
+opencv-python>=4.8.0        # Webcam capture and image processing
+torch>=2.0.0                # PyTorch (deep learning backend)
+torchvision>=0.15.0         # PyTorch vision utilities
+easyocr>=1.7.0              # OCR for reading digital scale display
+
+# ── API Server ────────────────────────────────────────────────────
+fastapi>=0.100.0            # REST API framework
+uvicorn[standard]>=0.23.0   # ASGI server for FastAPI
+pydantic>=2.0.0             # Data validation (used by FastAPI models)
+requests>=2.31.0            # HTTP client (detect.py → api_server, button_listener)
+
+# ── Data & Utilities ──────────────────────────────────────────────
+numpy>=1.24.0               # Numerical computing
+Pillow>=10.0.0              # Image processing
+PyYAML>=6.0                 # YAML config (dataset/data.yaml)
+matplotlib>=3.7.0           # Training plots
+tqdm>=4.65.0                # Progress bars
+pandas>=2.0.0               # Results analysis
+seaborn>=0.12.0             # Enhanced visualization
+
+# ── Raspberry Pi (install only on Pi) ────────────────────────────
+# gpiozero>=2.0             # GPIO button handling
+# RPi.GPIO>=0.7.1           # Low-level GPIO (gpiozero dependency)

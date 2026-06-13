@@ -1,0 +1,15 @@
+[Unit]
+Description=Fruit Detector Button Listener
+After=network.target
+
+[Service]
+ExecStart=/home/pi/FruitDetection_Fresh/venv/bin/python3 /home/pi/FruitDetection_Fresh/button_listener.py
+WorkingDirectory=/home/pi/FruitDetection_Fresh
+Restart=always
+RestartSec=5
+User=pi
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
